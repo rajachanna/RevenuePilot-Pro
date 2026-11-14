@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "revenuepilot-pro"
+version = "0.1.0"
+description = "Consent-aware local sales CRM with lead scoring and outreach review"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name="Raja Channa / NextGen Tech Solutions"}]
+license = {text="MIT"}
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "pydantic>=2.7,<3", "python-multipart>=0.0.18,<1"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "httpx>=0.27,<1"]
+[tool.setuptools]
+package-dir = {""="src"}
+packages = ["revenuepilot"]
+[tool.setuptools.package-data]
+revenuepilot = ["static/*.html"]
+[tool.pytest.ini_options]
+pythonpath=["src"]
+testpaths=["tests"]

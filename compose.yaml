@@ -1,0 +1,12 @@
+services:
+  revenuepilot:
+    build: .
+    env_file: .env
+    environment:
+      RP_DB_PATH: /data/revenuepilot.sqlite
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - crm-data:/data
+volumes:
+  crm-data:

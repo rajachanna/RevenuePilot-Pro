@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="color-scheme" content="dark">
+<title>RevenuePilot Pro | Sales Command Center</title>
+<style>
+:root{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#090e1a;color:#f2f5ff;font-size:14px}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 82% -12%,#1e3355 0,transparent 35%),#090e1a}
+main{max-width:1280px;margin:0 auto;padding:24px 24px 80px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-weight:850;display:flex;gap:11px;align-items:center;font-size:22px;letter-spacing:-.6px}
+.mark{display:grid;place-items:center;background:linear-gradient(145deg,#5febbe,#4485fb);color:#071421;width:42px;height:42px;border-radius:12px;font-size:24px}
+.tag{color:#89e1bd;border:1px solid #386a62;border-radius:20px;padding:8px 13px;font-weight:800;font-size:10px;letter-spacing:.08em}
+h1{font-size:clamp(31px,4.2vw,48px);letter-spacing:-1.6px;line-height:1.08;margin:40px 0 10px}
+h1 span{color:#73e5bf}h2{font-size:17px;margin:0 0 14px;letter-spacing:-.25px}h3{font-size:13px;margin:0}
+p,.muted{color:#97a9c2;line-height:1.55}p{max-width:760px;margin:0 0 18px}
+.warning{border-left:3px solid #ddba76;background:#24232b;border-radius:7px;padding:13px 15px;color:#e6d2a1;font-size:12px;line-height:1.5;margin:20px 0}
+.toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:18px}
+input,select,textarea{background:#142039;border:1px solid #36445b;border-radius:9px;padding:11px 12px;color:#f1f6ff;font:inherit;min-width:0}input::placeholder,textarea::placeholder{color:#8698ae}
+button{border:0;background:#63e2b8;color:#06221c;padding:12px 17px;font-weight:800;font-size:12px;border-radius:9px;cursor:pointer}
+button:hover{filter:brightness(1.08)}button.alt{background:#253d58;color:#deeeff}button.sm{padding:7px 10px;font-size:11px}
+button:disabled{opacity:.48;cursor:default}#key{min-width:220px;flex:1;max-width:410px}
+#message{min-height:20px;color:#f0b8a5;font-size:12px;margin:0 0 9px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 16px}
+.stat,.panel{background:#111c30;border:1px solid #2a3950;border-radius:15px;padding:21px}
+.stat small{color:#95a9c3;font-size:12px;display:block}.stat strong{font-size:31px;letter-spacing:-1px;display:block;margin:10px 0}.stat .hint{font-size:11px;color:#79d5b4}
+.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:15px;margin-top:16px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.spaced{margin-top:16px}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+label{display:block;font-size:12px;color:#a9bbd4;margin:10px 0 6px}.cols input,.cols select,textarea{width:100%}
+.panelsub{font-size:12px;margin-top:-5px;margin-bottom:13px}.full{width:100%}.box{border:1px solid #31435c;background:#18273d;border-radius:9px;padding:12px}
+#pipeline{display:flex;align-items:stretch;gap:6px;margin:12px 0 5px;height:28px;overflow:hidden;border-radius:8px}
+#pipeline div{background:#34677b;min-width:3px;color:white;display:grid;place-items:center;font-size:10px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:9px;font-size:11px;color:#a7b9d2}
+.dot{display:inline-block;width:8px;height:8px;border-radius:3px;background:#5a9ca1;margin-right:4px}
+.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px;min-width:650px}
+th,td{padding:12px 9px;border-bottom:1px solid #283952;text-align:left;vertical-align:top}th{color:#95a9c3;font-size:11px}tbody tr:last-child td{border-bottom:0}
+.score{font-weight:850;color:#8ee8bf}.tier{border:1px solid #4b7772;color:#9ce7c9;border-radius:15px;font-size:10px;padding:3px 8px}
+.actions{display:flex;gap:6px;flex-wrap:wrap}.actions button{white-space:nowrap}#selected{font-size:12px;color:#9bdbcf}
+code{color:#9debcc;background:#162942;padding:2px 5px;border-radius:5px}
+hr{border:0;border-top:1px solid #2b3b56;margin:18px 0}
+a{color:#85e8bd;text-decoration:none}a:hover{text-decoration:underline}
+li{color:#b1c2d8;line-height:1.6;margin:4px 0}footer{margin-top:30px;font-size:12px;color:#91a5bd}
+@media(max-width:930px){.grid{grid-template-columns:1fr}.stat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){main{padding:16px 12px 55px}.stat-grid{gap:8px}.stat{padding:13px}.stat strong{font-size:25px}.cols{grid-template-columns:1fr}header .tag{font-size:9px}}
+</style></head><body><main>
+<header><div class="brand"><span class="mark">↗</span><span>RevenuePilot <span style="color:#64e7ba">Pro</span></span></div><span class="tag">● ENGINEERING PROTOTYPE / V0.1</span></header>
+<h1>Turn inquiries into<br><span>organized opportunities.</span></h1>
+<p>A transparent sales operations workspace for lead qualification, pipeline movement, manual draft review and planned follow-ups.</p>
+<div class="warning">Local demonstration — synthetic leads only. Scoring is rules-based, not a trained conversion model. Gmail, HubSpot, n8n, automatic email sending and any real revenue tracking are NOT connected.</div>
+<div class="toolbar"><input type="password" id="key" placeholder="Paste your RP_OPERATOR_KEY" autocomplete="off"><button id="connect">Open workspace</button><button class="alt" id="refresh">Refresh</button><button class="alt" id="export">Export CSV</button></div><div id="message" role="status"></div>
+<div class="stat-grid"><div class="stat"><small>Leads in local CRM</small><strong id="total">—</strong><span class="hint">Verified database count</span></div><div class="stat"><small>High priority</small><strong id="high">—</strong><span class="hint">Explainable rules score</span></div><div class="stat"><small>Drafts awaiting review</small><strong id="draftCount">—</strong><span class="hint">No automatic sending</span></div><div class="stat"><small>Follow-ups due</small><strong id="dueCount">—</strong><span class="hint">Manual action required</span></div></div>
+<div class="grid"><section class="panel"><h2>Sales pipeline</h2><p class="panelsub">Actual local lead stages, not forecasted sales value.</p><div id="pipeline"></div><div class="legend" id="legend"></div><hr><h2>Add an inbound lead</h2><p class="panelsub">Use sample or permission-based inquiries. Contact permission is never assumed.</p>
+<form id="add"><div class="cols"><div><label for="name">Contact name</label><input id="name" required minlength="2" maxlength="100" placeholder="Alex Morgan"></div><div><label for="email">Email</label><input id="email" type="email" required maxlength="254" placeholder="alex@example.test"></div><div><label for="company">Company</label><input id="company" maxlength="120" placeholder="Northstar Studio"></div><div><label for="budget">Disclosed budget (USD)</label><input id="budget" type="number" min="0" max="100000000" placeholder="Optional"></div><div><label for="urgency">Timeframe</label><select id="urgency"><option value="unspecified">Unspecified</option><option value="this_week">This week</option><option value="this_month">This month</option><option value="later">Later</option></select></div><div><label for="source">Source</label><select id="source"><option value="website">Website</option><option value="inbound_form">Inbound form</option><option value="referral">Referral</option><option value="fiverr">Fiverr</option><option value="upwork">Upwork</option><option value="linkedin">LinkedIn</option><option value="other">Other</option></select></div></div>
+<label for="need">Project requirements</label><textarea id="need" required rows="3" minlength="5" maxlength="1000" placeholder="What does the customer need?"></textarea>
+<label class="row"><input type="checkbox" id="consent" style="width:auto"><span>Customer has explicitly agreed to be contacted</span></label>
+<button type="submit">Save & score this lead</button></form></section>
+<section class="panel"><h2>Selected lead actions</h2><p id="selected">Select a lead from the table below.</p><div class="row"><select id="stage"><option value="qualified">Qualified</option><option value="contacted">Contacted</option><option value="meeting">Meeting</option><option value="won">Won</option><option value="lost">Lost</option></select><button id="move" class="alt">Move stage</button></div><hr><h2>Outreach draft</h2><p class="panelsub">Drafts require contact permission; human approval does not send mail.</p><div class="row"><select id="purpose"><option value="introduction">Introduction</option><option value="meeting">Meeting request</option><option value="follow_up">Follow-up</option></select><button id="draft" class="alt">Generate local draft</button></div><div id="draftPreview" class="box" style="white-space:pre-wrap;margin-top:12px;min-height:74px;color:#c4dddc;font-size:12px">Select a consented lead to generate a reviewable message.</div><div class="row spaced"><button id="approve">Approve draft</button><button id="reject" class="alt">Reject draft</button></div><hr><h2>Schedule follow-up</h2><label for="taskTitle">Task title</label><input id="taskTitle" class="full" maxlength="180" placeholder="Prepare product demo"><label for="taskDate">When (local time in browser)</label><input type="datetime-local" id="taskDate" class="full"><button id="addTask" class="alt spaced">Create follow-up task</button></section></div>
+<section class="panel spaced"><div class="row" style="justify-content:space-between"><h2>Lead intelligence</h2><div class="row"><label style="margin:0" for="filter">Stage</label><select id="filter"><option value="">All</option><option value="new">New</option><option value="qualified">Qualified</option><option value="contacted">Contacted</option><option value="meeting">Meeting</option><option value="won">Won</option><option value="lost">Lost</option></select></div></div><div class="tablewrap"><table><thead><tr><th>Lead</th><th>Company</th><th>Source</th><th>Score / reasons</th><th>Stage</th><th>Contact permission</th><th></th></tr></thead><tbody id="leads"><tr><td colspan="7" class="muted">Connect to load data.</td></tr></tbody></table></div></section>
+<div class="grid"><section class="panel"><h2>Draft review queue</h2><div class="tablewrap"><table style="min-width:370px"><thead><tr><th>Subject</th><th>Purpose</th><th>Status</th></tr></thead><tbody id="drafts"></tbody></table></div></section><section class="panel"><h2>Follow-up tasks</h2><div id="tasks" class="muted">Connect to load tasks.</div></section></div>
+<section class="panel spaced"><h2>Import consent-aware leads from CSV</h2><p class="panelsub">Max 250 rows / 200 KB. Records are stored locally only; unknown permission defaults to false.</p><div class="row"><input id="csv" type="file" accept=".csv,text/csv"><button class="alt" id="import">Import CSV</button></div><div id="importResult" class="muted" style="margin-top:11px"></div></section>
+<footer><a href="/docs">API docs</a> · <a href="https://github.com/rajachanna/RevenuePilot-Pro">GitHub project</a> · <a href="https://nextgentechdev.com">NextGen Tech Solutions</a><br>Demo data is stored on this instance only. No automated prospecting, external CRM sync, scheduled sending or revenue generation is claimed.</footer>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);let key='',selected=null,currentDraft=null,allLeads=[];
+const show=(s)=>{$('message').textContent=s};
+async function request(path,method='GET',body=null,isFile=false){
+  const headers={'X-Operator-Key':key};if(body&&!isFile)headers['Content-Type']='application/json';
+  const r=await fetch(path,{method,headers,cache:'no-store',...(body?{body:isFile?body:JSON.stringify(body)}:{})});
+  if(!r.ok){let message='HTTP '+r.status;try{const j=await r.json();message=typeof j.detail==='string'?j.detail:JSON.stringify(j.detail)}catch{}throw Error(message)}
+  return r;
+}
+function cell(tr,value){const td=document.createElement('td');td.textContent=String(value??'');tr.appendChild(td);return td}
+async function refresh(){if(!key){show('Set an operator key first.');return}
+  try{const [m,l,d,t]=await Promise.all([request('/api/metrics'),request('/api/leads'+($('filter').value?'?stage='+$('filter').value:'')),request('/api/drafts'),request('/api/tasks')]);
+   const metrics=await m.json(), leads=(await l.json()).leads, drafts=(await d.json()).drafts, tasks=(await t.json()).tasks;
+   allLeads=leads;$('total').textContent=metrics.leads_total;$('high').textContent=metrics.by_tier.HIGH||0;$('draftCount').textContent=metrics.drafts_to_review;$('dueCount').textContent=metrics.tasks_due;
+   const stages=['new','qualified','contacted','meeting','won','lost'],total=metrics.leads_total||1;
+   $('pipeline').replaceChildren();$('legend').replaceChildren();stages.forEach((name,i)=>{const n=metrics.by_stage[name]||0;if(n){const bar=document.createElement('div');bar.style.flex=String(n/total);bar.style.background=['#31667e','#3c8190','#337d8b','#4b93a2','#3aaf8a','#764b64'][i];bar.title=name+' '+n;bar.textContent=n;$('pipeline').appendChild(bar)} const label=document.createElement('span');label.textContent=name+' '+n;$('legend').appendChild(label)});
+   const tb=$('leads');tb.replaceChildren();for(const lead of leads){const tr=document.createElement('tr');cell(tr,lead.name+'\n'+lead.email);cell(tr,lead.company||'—');cell(tr,lead.source);
+    const score=cell(tr,lead.score+' / '+lead.tier);score.title=lead.reasons.join('; ');score.className='score';cell(tr,lead.stage);cell(tr,lead.consent_contact?'Yes':'No');
+    const action=document.createElement('td'),btn=document.createElement('button');btn.className='sm alt';btn.textContent='Select';btn.onclick=()=>{selected=lead;currentDraft=null;$('selected').textContent=lead.name+' · '+lead.stage+' · score '+lead.score+' — '+lead.reasons.join('; ');$('draftPreview').textContent='Choose a template to prepare a manual review draft.'};action.appendChild(btn);tr.appendChild(action);tb.appendChild(tr)}
+   if(!leads.length){const tr=document.createElement('tr');const td=cell(tr,'No leads for this stage');td.colSpan=7;tb.appendChild(tr)}
+   const dt=$('drafts');dt.replaceChildren();drafts.forEach(v=>{const tr=document.createElement('tr');cell(tr,v.subject);cell(tr,v.purpose);cell(tr,v.status);tr.onclick=()=>{currentDraft=v;$('draftPreview').textContent=v.subject+'\n\n'+v.body+'\n\nStatus: '+v.status};dt.appendChild(tr)});
+   const ts=$('tasks');ts.replaceChildren();tasks.forEach(t=>{const r=document.createElement('div');r.className='row box';r.style.margin='7px 0';const label=document.createElement('span');label.style.flex='1';label.textContent=t.title+' · '+new Date(t.due_at).toLocaleString()+' · '+t.status;r.appendChild(label);
+    if(t.status==='pending'){const b=document.createElement('button');b.className='sm alt';b.textContent='Complete';b.onclick=async()=>{try{await request('/api/tasks/'+t.id+'/complete','POST');await refresh()}catch(e){show(e.message)}};r.appendChild(b)}ts.appendChild(r)});
+   show('Workspace updated — data from local SQLite only.');
+  }catch(e){show(e.message)}
+}
+$('connect').onclick=()=>{key=$('key').value;$('key').value='';refresh()};$('refresh').onclick=refresh;$('filter').onchange=refresh;
+$('add').onsubmit=async(e)=>{e.preventDefault();try{const b=$('budget').value;await request('/api/leads','POST',{name:$('name').value,email:$('email').value,company:$('company').value,need:$('need').value,budget_usd:b===''?null:Number(b),urgency:$('urgency').value,source:$('source').value,consent_contact:$('consent').checked});$('add').reset();await refresh()}catch(err){show(err.message)}};
+$('move').onclick=async()=>{if(!selected){show('Select a lead first.');return}try{selected=await(await request('/api/leads/'+selected.id+'/stage','POST',{stage:$('stage').value})).json();await refresh()}catch(e){show(e.message)}};
+$('draft').onclick=async()=>{if(!selected){show('Select a lead first.');return}try{currentDraft=await(await request('/api/leads/'+selected.id+'/drafts','POST',{purpose:$('purpose').value})).json();$('draftPreview').textContent=currentDraft.subject+'\n\n'+currentDraft.body+'\n\nStatus: pending_review — not sent';await refresh()}catch(e){show(e.message)}};
+async function review(approved){if(!currentDraft){show('Choose a draft first.');return}try{currentDraft=await(await request('/api/drafts/'+currentDraft.id+'/review','POST',{approved,note:''})).json();$('draftPreview').textContent=currentDraft.subject+'\n\n'+currentDraft.body+'\n\nStatus: '+currentDraft.status+' (no email sent)';await refresh()}catch(e){show(e.message)}}
+$('approve').onclick=()=>review(true);$('reject').onclick=()=>review(false);
+$('addTask').onclick=async()=>{if(!selected){show('Select a lead first.');return}try{const dt=new Date($('taskDate').value);if(!Number.isFinite(dt.valueOf()))throw Error('Choose a task date and time');await request('/api/leads/'+selected.id+'/tasks','POST',{title:$('taskTitle').value,due_at:dt.toISOString()});$('taskTitle').value='';await refresh()}catch(e){show(e.message)}};
+$('import').onclick=async()=>{if(!$('csv').files.length){show('Choose a CSV first');return}try{const f=new FormData();f.append('file',$('csv').files[0]);const data=await(await request('/api/import/csv','POST',f,true)).json();$('importResult').textContent=JSON.stringify(data);await refresh()}catch(e){show(e.message)}};
+$('export').onclick=async()=>{try{const r=await request('/api/export/leads.csv');const blob=await r.blob();const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='revenuepilot-leads.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}catch(e){show(e.message)}};
+})();
+</script></body></html>

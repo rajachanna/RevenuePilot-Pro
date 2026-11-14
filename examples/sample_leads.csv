@@ -1,0 +1,4 @@
+name,email,company,need,budget_usd,urgency,source,consent_contact
+Alex Morgan,alex@example.test,Northstar Demo Co,Need CRM integration and a sales dashboard to track our leads,4200,this_month,inbound_form,true
+Jordan Lee,jordan@example.test,Pine Harbor LLC,We need an automation pipeline for contact requests,1200,this_week,referral,true
+Sam Taylor,sam@example.test,,Looking for a new website with basic contact forms,,later,csv,false
