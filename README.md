@@ -153,3 +153,9 @@ This repository demonstrates careful backend architecture, defensible workflow d
 Python automation · AI agent engineering · CRM workflows · Business API integrations.
 
 *MIT-licensed educational engineering prototype. It neither sends unsolicited email nor guarantees sales results.*
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
